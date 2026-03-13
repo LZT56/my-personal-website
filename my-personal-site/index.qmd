@@ -1,0 +1,27 @@
+---
+title: ""
+about:
+  template: jolla
+  image: images/snoopy.jpg
+---
+
+# [Welcome]{.welcome-link}
+
+---
+
+### Hi~I'm LZT
+
+**欢迎来到我的个人主页~ **
+
+<br>
+
+[About me](about.qmd){.about-btn}
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const welcome = document.querySelector('.welcome-link');
+  if (welcome) {
+    welcome.addEventListener('click', () => { window.location.href = 'about.qmd'; });
+  }
+});
+</script>

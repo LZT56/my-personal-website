@@ -1,0 +1,46 @@
+---
+title: "About Me"
+about:
+  template: trestles  # 关键：实现左侧头像+链接，右侧正文
+  image: images/snoopy.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:1294814536@qq.com
+    - icon: qq
+      text: QQ
+      href: https://im.qq.com
+---
+
+## 个人档案
+
+* **姓名**：吕智彤
+* **学号**：2025303110051
+* **学校**：华中农业大学
+* **专业**：土壤学 (研一)
+
+---
+
+### 🎓 教育背景 (Education)
+
+**华中农业大学 (HZAU)** | 武汉, 中国  
+资源与环境学院 | 硕士研究生 | 2025.09 - 至今
+
+---
+
+### 💻 建站技术栈 (Tools)
+
+本次个人主页搭建基于以下现代技术工具：
+
+* **Quarto**: 科学技术出版系统
+* **Positron**: 下一代数据科学 IDE
+* **Tailored CSS**: 自定义深色主题样式
+* **Markdown**: 结构化内容编写
+
+---
+
+### 💬 联系我
+
+* **邮箱**: 1294814536@qq.com
+
+* 欢迎通过邮箱或 QQ 与我交流。

@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "Welcome\n\n\nHi~I’m LZT\n欢迎来到我的个人主页~ \n\nAbout me"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "姓名：吕智彤\n学号：2025303110051\n学校：华中农业大学\n专业：土壤学 (研一)\n\n\n\n\n华中农业大学 (HZAU) | 武汉, 中国\n资源与环境学院 | 硕士研究生 | 2025.09 - 至今\n\n\n\n\n本次个人主页搭建基于以下现代技术工具：\n\nQuarto: 科学技术出版系统\nPositron: 下一代数据科学 IDE\nTailored CSS: 自定义深色主题样式\nMarkdown: 结构化内容编写\n\n\n\n\n\n\n邮箱: 1294814536@qq.com\n欢迎通过邮箱或 QQ 与我交流。"
+  },
+  {
+    "objectID": "about.html#个人档案",
+    "href": "about.html#个人档案",
+    "title": "About Me",
+    "section": "",
+    "text": "姓名：吕智彤\n学号：2025303110051\n学校：华中农业大学\n专业：土壤学 (研一)\n\n\n\n\n华中农业大学 (HZAU) | 武汉, 中国\n资源与环境学院 | 硕士研究生 | 2025.09 - 至今\n\n\n\n\n本次个人主页搭建基于以下现代技术工具：\n\nQuarto: 科学技术出版系统\nPositron: 下一代数据科学 IDE\nTailored CSS: 自定义深色主题样式\nMarkdown: 结构化内容编写\n\n\n\n\n\n\n邮箱: 1294814536@qq.com\n欢迎通过邮箱或 QQ 与我交流。"
+  }
+]

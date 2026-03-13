@@ -1,0 +1,36 @@
+/* 详情页左右分栏的线条颜色 */
+.quarto-about-trestles .about-entity {
+  border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+  padding-right: 2em;
+}
+
+/* 文字呼吸感 */
+p, li {
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* 首页白色圈圈按钮样式 */
+.about-btn {
+  display: inline-block;
+  padding: 10px 25px;
+  border: 1px solid white;
+  border-radius: 25px;
+  color: white !important;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background: white;
+  color: black !important;
+}
+
+/* Welcome 文字样式 */
+.welcome-link {
+  cursor: pointer;
+  transition: 0.3s;
+}
+.welcome-link:hover {
+  opacity: 0.7;
+}
